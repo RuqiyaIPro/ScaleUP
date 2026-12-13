@@ -1,0 +1,96 @@
+[
+    {
+        "username": "Admin",
+        "userEmail": "admin1@gmail.com",
+        "password": "1234",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "Admin",
+        "userEmail": "admin2@gmail.com",
+        "password": "1234",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "Ahmed Al-Ahmed",
+        "userEmail": "ahmed@gmail.com",
+        "password": "1265",
+        "userRoles": [
+            "Idea Owner"
+        ]
+    },
+    {
+        "username": "John Doe",
+        "userEmail": "john@gmail.com",
+        "password": "5678",
+        "userRoles": [
+            "Investor"
+        ]
+    },
+    {
+        "username": "Jane Smith",
+        "userEmail": "jane@gmail.com",
+        "password": "9012",
+        "userRoles": [
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "Bob Johnson",
+        "userEmail": "bob@gmail.com",
+        "password": "3456",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "Ali Bin Ali",
+        "userEmail": "ali@gmail.com",
+        "password": "7890",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "Sara Al-Sara",
+        "userEmail": "sara@gmail.com",
+        "password": "1111",
+        "userRoles": [
+            "Idea Owner",
+            "Investor"
+        ]
+    },
+    {
+        "username": "Reem Al-Non",
+        "userEmail": "reem@gmail.com",
+        "password": "0000",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    },
+    {
+        "username": "testueer",
+        "userEmail": "testuser@gmail.com",
+        "password": "1234",
+        "userRoles": [
+            "Idea Owner",
+            "Investor",
+            "Factory Owner"
+        ]
+    }
+]
